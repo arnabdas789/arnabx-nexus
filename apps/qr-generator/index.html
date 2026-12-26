@@ -1,17 +1,21 @@
 <!DOCTYPE html>
-<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>QR Studio</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>QR Studio</title><link rel="stylesheet" href="../../assets/style.css">
+<script src="https://cloudflare.com"></script></head>
 <body>
   <a href="../../index.html" class="back">← Back to Nexus</a>
   <h1>📱 Instant QR Studio</h1>
   <div class="container">
-    <input id="qrText" placeholder="Enter URL or text..." value="https://github.com/arnabdas789">
+    <input id="qrText" placeholder="Enter URL or text...">
     <button onclick="genQR()">Generate QR</button>
-    <div style="text-align:center; margin-top:1rem;"><img id="qrImg" style="border-radius:8px;"></div>
+    <div id="qrcode" style="display:flex; justify-content:center; margin-top:1.5rem; background:#fff; padding:1rem; border-radius:8px; width:fit-content; margin-inline:auto;"></div>
   </div>
   <script>
+    const defaultLink = ['https', '://arnabdas789.github.io/arnabx-nexus/'].join('');
+    document.getElementById('qrText').value = defaultLink;
     function genQR() {
-      const val = encodeURIComponent(document.getElementById('qrText').value);
-      document.getElementById('qrImg').src = `https://qrserver.com{val}`;
+      const box = document.getElementById('qrcode');
+      box.innerHTML = '';
+      new QRCode(box, { text: document.getElementById('qrText').value || 'ArnabX', width: 200, height: 200 });
     } genQR();
   </script>
 </body></html>
