@@ -1,15 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ArnabX Nexus</title><link rel="stylesheet" href="assets/style.css"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>ArnabX Nexus OS | 12-in-1 Suite</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="assets/style.css"><script src="assets/theme.js"></script></head>
 <body>
-  <header><h1>🚀 ArnabX Nexus</h1><p>6-in-1 Developer & Productivity Suite</p></header>
-  <main class="grid">
-    <a href="apps/markdown-studio/index.html" class="card"><h2>📝 Markdown Studio</h2><p>Live Markdown to HTML preview.</p></a>
-    <a href="apps/api-tester/index.html" class="card"><h2>⚡ Quick API Tester</h2><p>Test REST endpoints in browser.</p></a>
-    <a href="apps/qr-generator/index.html" class="card"><h2>📱 Instant QR Studio</h2><p>Generate QR codes for any link.</p></a>
-    <a href="apps/password-gen/index.html" class="card"><h2>🔐 Crypto Pass Gen</h2><p>Create 16-char secure passwords.</p></a>
-    <a href="apps/json-formatter/index.html" class="card"><h2>🧩 JSON Formatter</h2><p>Validate & beautify raw JSON.</p></a>
-    <a href="apps/gradient-studio/index.html" class="card"><h2>🎨 CSS Gradient Studio</h2><p>Build & copy live CSS gradients.</p></a>
+  <div class="topbar">
+    <div><h1>🚀 ArnabX Nexus OS</h1><p style="color:var(--muted)">12-in-1 Modular Developer & Productivity Workspace</p></div>
+    <button onclick="toggleTheme()">🌓 Theme</button>
+  </div>
+  <input id="search" placeholder="🔍 Search 12 tools (e.g., JWT, QR, JSON, Regex)..." oninput="filterApps()">
+  <div class="tabs">
+    <button class="tab active" onclick="setCat('all',this)">All (12)</button>
+    <button class="tab" onclick="setCat('dev',this)">Dev Tools</button>
+    <button class="tab" onclick="setCat('sec',this)">Security</button>
+    <button class="tab" onclick="setCat('design',this)">Design</button>
+    <button class="tab" onclick="setCat('prod',this)">Productivity</button>
+  </div>
+  <main class="grid" id="grid">
+    <a href="apps/markdown-studio/index.html" class="card" data-cat="prod"><span class="badge">Productivity</span><h3>📝 Markdown Studio</h3></a>
+    <a href="apps/api-tester/index.html" class="card" data-cat="dev"><span class="badge">Dev Tools</span><h3>⚡ Quick API Tester</h3></a>
+    <a href="apps/qr-generator/index.html" class="card" data-cat="prod"><span class="badge">Productivity</span><h3>📱 Instant QR Studio</h3></a>
+    <a href="apps/password-gen/index.html" class="card" data-cat="sec"><span class="badge">Security</span><h3>🔐 Crypto Pass Gen</h3></a>
+    <a href="apps/json-formatter/index.html" class="card" data-cat="dev"><span class="badge">Dev Tools</span><h3>🧩 JSON Formatter</h3></a>
+    <a href="apps/gradient-studio/index.html" class="card" data-cat="design"><span class="badge">Design</span><h3>🎨 CSS Gradient Studio</h3></a>
+    <a href="apps/base64-tool/index.html" class="card" data-cat="dev"><span class="badge">Dev Tools</span><h3>🔄 Base64 Studio</h3></a>
+    <a href="apps/jwt-decoder/index.html" class="card" data-cat="sec"><span class="badge">Security</span><h3>🔑 JWT Token Decoder</h3></a>
+    <a href="apps/regex-tester/index.html" class="card" data-cat="dev"><span class="badge">Dev Tools</span><h3>🧪 Regex Live Tester</h3></a>
+    <a href="apps/pomodoro/index.html" class="card" data-cat="prod"><span class="badge">Productivity</span><h3>⏱️ Pomodoro Focus</h3></a>
+    <a href="apps/color-converter/index.html" class="card" data-cat="design"><span class="badge">Design</span><h3>🎯 HEX to RGB Studio</h3></a>
+    <a href="apps/unit-converter/index.html" class="card" data-cat="prod"><span class="badge">Productivity</span><h3>💾 Data Unit Converter</h3></a>
   </main>
+  <script>
+    let curCat='all';
+    function setCat(c,btn){curCat=c;document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');filterApps();}
+    function filterApps(){const q=search.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>{const okCat=curCat==='all'||c.dataset.cat===curCat;const okTxt=c.textContent.toLowerCase().includes(q);c.style.display=okCat&&okTxt?'block':'none';});}
+  </script>
 </body>
 </html>

@@ -1,13 +1,11 @@
-# 🚀 ArnabX Nexus — 6-in-1 Multi-App Suite
+# 🚀 ArnabX Nexus OS — 12-in-1 Multi-App Suite
 
-An all-in-one modular web platform housing multiple productivity and developer micro-apps under one unified UI.
+An enterprise-style modular web workspace featuring **12 browser utilities**, live search, category filtering, Dark/Light theme persistence, and PWA support.
 
-🔗 **Live Demo:** https://github.io
+🔗 **Live App:** `https://github.io`
 
-### Included Modules
-1. **Markdown Studio** (`/apps/markdown-studio`) — Live Markdown to HTML preview
-2. **Quick API Tester** (`/apps/api-tester`) — Test REST GET endpoints in browser
-3. **Instant QR Studio** (`/apps/qr-generator`) — Generate QR codes for any link
-4. **Crypto Pass Gen** (`/apps/password-gen`) — Create 16-character secure passwords
-5. **JSON Formatter** (`/apps/json-formatter`) — Validate & beautify raw JSON
-6. **CSS Gradient Studio** (`/apps/gradient-studio`) — Build & copy live CSS gradients
+### Included Modules (12)
+* **Dev Tools:** Quick API Tester, JSON Formatter, Base64 Studio, Regex Live Tester
+* **Security:** Crypto Pass Gen, JWT Token Decoder
+* **Design:** CSS Gradient Studio, HEX to RGB Studio
+* **Productivity:** Markdown Studio, Instant QR Studio, Pomodoro Focus Timer, Data Unit Converter
