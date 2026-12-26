@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Markdown Studio</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body>
+  <a href="../../index.html" class="back">← Back to Nexus</a>
+  <h1>📝 Markdown Studio</h1>
+  <div class="container">
+    <textarea id="md" rows="6" placeholder="Type # Heading or **Bold** here..."># Hello ArnabX!</textarea>
+    <div id="out" style="margin-top:1rem; padding:1rem; background:#0f172a; border-radius:8px;"></div>
+  </div>
+  <script>
+    const md = document.getElementById('md'), out = document.getElementById('out');
+    const render = () => out.innerHTML = md.value.replace(/^# (.*$)/gim, '<h1>$1</h1>').replace(/\*\*(.*)\*\*/gim, '<b>$1</b>').replace(/\n/g, '<br>');
+    md.addEventListener('input', render); render();
+  </script>
+</body></html>

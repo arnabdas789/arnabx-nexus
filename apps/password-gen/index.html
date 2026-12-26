@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Password Gen</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body>
+  <a href="../../index.html" class="back">← Back to Nexus</a>
+  <h1>🔐 Crypto Pass Gen</h1>
+  <div class="container">
+    <input id="passOut" readonly>
+    <button onclick="genPass()">Generate 16-Char Password</button>
+  </div>
+  <script>
+    function genPass() {
+      const chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*";
+      let pass = "";
+      for(let i=0; i<16; i++) pass += chars[Math.floor(Math.random()*chars.length)];
+      document.getElementById('passOut').value = pass;
+    } genPass();
+  </script>
+</body></html>

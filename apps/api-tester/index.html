@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>API Tester</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body>
+  <a href="../../index.html" class="back">← Back to Nexus</a>
+  <h1>⚡ Quick API Tester</h1>
+  <div class="container">
+    <input id="url" value="https://typicode.com" placeholder="Enter API URL">
+    <button onclick="fetchApi()">Send GET Request</button>
+    <pre id="res" style="margin-top:1rem; overflow-x:auto; color:#38bdf8;"></pre>
+  </div>
+  <script>
+    async function fetchApi() {
+      const resBox = document.getElementById('res');
+      resBox.textContent = 'Loading...';
+      try {
+        const r = await fetch(document.getElementById('url').value);
+        resBox.textContent = JSON.stringify(await r.json(), null, 2);
+      } catch (e) { resBox.textContent = 'Error: ' + e.message; }
+    }
+  </script>
+</body></html>
