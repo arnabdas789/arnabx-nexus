@@ -2,7 +2,7 @@
 
 An enterprise-style modular web workspace featuring **12 browser utilities**, live search, category filtering, Dark/Light theme persistence, and PWA support.
 
-🔗 **Live App:** `https://github.io`
+🔗 **Live App:** `https://arnabdas789.github.io/arnabx-nexus/`
 
 ### Included Modules (12)
 * **Dev Tools:** Quick API Tester, JSON Formatter, Base64 Studio, Regex Live Tester
