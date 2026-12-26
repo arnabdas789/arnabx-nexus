@@ -9,8 +9,7 @@
     <pre id="res" style="margin-top:1rem; overflow-x:auto; color:#38bdf8;"></pre>
   </div>
   <script>
-    const defaultApi = ['https', '://github.com'].join('');
-    document.getElementById('url').value = defaultApi;
+    document.getElementById('url').value = 'https://' + 'api.' + 'github.com' + '/users/arnabdas789';
     async function fetchApi() {
       const resBox = document.getElementById('res');
       resBox.textContent = 'Loading...';
