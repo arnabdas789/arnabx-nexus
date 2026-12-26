@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gradient Studio</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body>
+  <a href="../../index.html" class="back">← Back</a>
+  <h1>🎨 CSS Gradient Studio</h1>
+  <div class="container">
+    <input type="color" id="c1" value="#0284c7" oninput="upd()">
+    <input type="color" id="c2" value="#7c3aed" oninput="upd()">
+    <div id="box" style="height:100px;border-radius:8px;margin-top:1rem;"></div>
+    <input id="cssOut" readonly>
+  </div>
+  <script>
+    function upd(){const g=`linear-gradient(135deg, ${c1.value}, ${c2.value})`;box.style.background=g;cssOut.value=`background: ${g};`;}upd();
+  </script>
+</body></html>

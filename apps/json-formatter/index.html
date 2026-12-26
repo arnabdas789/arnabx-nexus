@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>JSON Formatter</title><link rel="stylesheet" href="../../assets/style.css"></head>
+<body>
+  <a href="../../index.html" class="back">← Back</a>
+  <h1>🧩 JSON Formatter</h1>
+  <div class="container">
+    <textarea id="jin" rows="5">{"project":"Nexus","modules":6,"active":true}</textarea>
+    <button onclick="fmt()">Format JSON</button>
+    <pre id="jout" style="margin-top:1rem;color:#38bdf8;overflow-x:auto;"></pre>
+  </div>
+  <script>
+    function fmt(){try{jout.textContent=JSON.stringify(JSON.parse(jin.value),null,2)}catch(e){jout.textContent='Invalid JSON'}}
+  </script>
+</body></html>
