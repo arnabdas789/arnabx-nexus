@@ -1,5 +1,7 @@
 # 🚀 ArnabX Nexus OS — 12-in-1 Multi-App Suite
 
+![Release](https://shields.io) ![License](https://shields.io) ![CI](https://shields.io)
+
 An enterprise-style modular web workspace featuring **12 browser utilities**, live search, category filtering, Dark/Light theme persistence, and PWA support.
 
 🔗 **Live App:** `https://arnabdas789.github.io/arnabx-nexus/`
