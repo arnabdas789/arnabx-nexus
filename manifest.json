@@ -1,9 +1,8 @@
 {
-  "name": "ArnabX Nexus OS",
-  "short_name": "Nexus OS",
-  "description": "12-in-1 Modular Developer & Productivity Web OS",
-  "start_url": "./",
+  "name": "Nexus",
+  "short_name": "Nexus",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050811",
+  "background_color": "#0f172a",
   "theme_color": "#38bdf8"
 }
