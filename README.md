@@ -1,13 +1,25 @@
-# 🚀 ArnabX Nexus OS — 12-in-1 Multi-App Suite
+<div align="center">
 
-![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
+# ⚡ Arnabx Nexus
+### All-in-One Modular Developer & Productivity Multi-App Platform
 
-An enterprise-style modular web workspace featuring **12 browser utilities**, live search, category filtering, Dark/Light theme persistence, and PWA support.
+<p>
+  <a href="https://arnabdas789.github.io/arnabx-nexus/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-🔗 **Live App:** `https://arnabdas789.github.io/arnabx-nexus/`
+</div>
 
-### Included Modules (12)
-* **Dev Tools:** Quick API Tester, JSON Formatter, Base64 Studio, Regex Live Tester
-* **Security:** Crypto Pass Gen, JWT Token Decoder
-* **Design:** CSS Gradient Studio, HEX to RGB Studio
-* **Productivity:** Markdown Studio, Instant QR Studio, Pomodoro Focus Timer, Data Unit Converter
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnabx-nexus/](https://arnabdas789.github.io/arnabx-nexus/)
+- **Source Code:** [https://github.com/arnabdas789/arnabx-nexus](https://github.com/arnabdas789/arnabx-nexus)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
